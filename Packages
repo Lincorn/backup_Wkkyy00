@@ -16052,6 +16052,40 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Name: 键盘小猫
 
+Package: com.wkk.keyboardcatx
+Version: 1.0-5
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64e.deb
+Size: 179984
+MD5sum: 7a9e61ec2a6b709d8b6e41ea61cf0b9a
+SHA1: 4d740cf116a1bb446760140772e6a0b4422cba06
+SHA256: 6fa50950647a0803bb95fe43a4328aa29414704449230724e7c9ca5d5c6c8898
+Section: Tweaks
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 键盘小猫
+
+Package: com.wkk.keyboardcatx
+Version: 1.0-5
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 960
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: ./debs/com.wkk.keyboardcatx_1.0-5_iphoneos-arm64.deb
+Size: 182166
+MD5sum: b3c7258239133f4bb3cd6a57b8c3e937
+SHA1: 9d9cfbc017de3311bb63afba6a509611bbe7e352
+SHA256: 28e9040805d9fbf170b397675a0f904a33d9a241d07d2f096d1c5fdf5fc7812d
+Section: Tweaks
+Description: 键盘上一只小猫。（小猫样式深浅模式自适应变化）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: 键盘小猫
+
 Package: com.wkk.keyboardx
 Version: 1.2-2end
 Architecture: iphoneos-arm64e
@@ -16357,6 +16391,40 @@ Description: 自定义通知横幅，已汉化。
 Author: b4db1r3
 Icon: https://sini921.github.io/repo/sileodepiction/icon/kuku.png
 Name: KuKu Reborn
+
+Package: com.wkk.kunicondance
+Version: 1.0-1
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64.deb
+Size: 63436
+MD5sum: 41355865def971b442838f11f6f5940a
+SHA1: 03468a987c87957952bf55248aa182f2fdcf8558
+SHA256: aae13b2a05285d6d6e4066fb1912bc1b9c13af7bdde163cd86352ee99c12477a
+Section: Tweaks
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KunIconDance
+
+Package: com.wkk.kunicondance
+Version: 1.0-1
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.wkk.kunicondance_1.0-1_iphoneos-arm64e.deb
+Size: 63360
+MD5sum: bbdd8290550d0fe3a74035b5efd8e236
+SHA1: d988258e7e9e3870d0f0b5cfdeedcfc86c7b0111
+SHA256: 6a1b7e970061b9b67a56fdf0ba0660ec335b02eb55a994be012a03ba0d999f1b
+Section: Tweaks
+Description: 爱坤跳舞。触发方式：摇晃一下手机。
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+Name: KunIconDance
 
 Package: com.wkk.latchkey
 Version: 2.3.3
